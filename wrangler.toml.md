@@ -1,0 +1,5 @@
+name = "andrewgibson-site"
+compatibility_date = "2026-12-17"
+
+[assets]
+directory = "./public"
