@@ -1,5 +1,7 @@
 ---
 title: Andrew Gibson
+created: Dec 15, 2026
+status: ready
 ---
 
 IT & Cybersecurity professional in Coeur d'Alene, ID, focused on **CompTIA Network+**, **Security+**, and pivoting into **Cyber Threat Intelligence (CTI)**.
