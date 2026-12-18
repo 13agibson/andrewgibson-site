@@ -8,6 +8,6 @@ IT & Cybersecurity professional in Coeur d'Alene, ID, focused on **CompTIA Netwo
 
 ---
 
-* [[projects/index|Projects]] — M4 Mac mini homelab and hands-on write-ups
-* [[blog/index|Blog]] — Cybersecurity, psychology, and miscellaneous writing
-* [[reference/index|Reference]] — Searchable cheat sheets and study notes
+* [[Projects/index|Projects]] — M4 Mac mini homelab and hands-on write-ups
+* [[Blog/index|Blog]] — Cybersecurity, psychology, and miscellaneous writing
+* [[Reference/index|Reference]] — Searchable cheat sheets and study notes
