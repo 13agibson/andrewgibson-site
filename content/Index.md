@@ -1,6 +1,6 @@
 ---
 title: Andrew Gibson
-created: Dec 15, 2026
+date: Dec 21, 2026
 status: ready
 ---
 
