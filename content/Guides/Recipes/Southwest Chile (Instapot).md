@@ -1,4 +1,4 @@
-![[DCF0CDB7-038D-4B02-A215-948F2D659CEC_1_105_c 1.jpeg]]
+![[Southwest-Chile_Instapot.jpeg]]
 ## Ingredients
 ### **The Base**
 - 2 pounds 93% lean ground beef

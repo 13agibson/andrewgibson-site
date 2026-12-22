@@ -1,0 +1,4 @@
+## Philosophy
+Batching is the primary tool used through these guides. People who experience executive dysfunction chronically fluctuate between high energy states and low energy states. Batching is meant to optimize the highs and ensure compliance during the lows. Much of this will assume that you understand your pattern. If you do not understand your basic pattern I will provide telemetry charts which are designed specifically to help you identify your overall pattern. It's imperative to establish cues early on to ensure compliance such as a calendar/alarm system. Its also vital to not accidentally overload yourself with "all or nothing" thinking which will sabotage habits long term despite feeling like your energy is able to handle it. 
+## Telemetry
+Without knowing precisely what the patterns in your life are, blind spots are to be expected. for example:
